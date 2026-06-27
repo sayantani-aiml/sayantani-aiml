@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sayantani Das 👋
 
-<!--
-**sayantani-aiml/sayantani-aiml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student at IEM, Kolkata
 
-Here are some ideas to get you started:
+💻 AI-Assisted Frontend Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎨 Co-Founder of Design Craft Studio
+
+🌱 Currently Learning
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- Responsive Web Design
+
+🚀 What I'm Building
+- Business Websites
+- Portfolio Websites
+- AI-Assisted Web Applications
+- Creative Digital Experiences
+
+📌 Featured Projects
+⭐ Assignment Planner
+⭐ IEM Smart Credit System
+⭐ Restaurant Website
+⭐ Salon Website
+⭐ Art Portfolio
+
+📫 Connect with me
+
+LinkedIn: www.linkedin.com/in/sayantani-das-6b4477379
+Portfolio:
+Email: sayantani.das030807@gmail.com
