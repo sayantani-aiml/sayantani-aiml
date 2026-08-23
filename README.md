@@ -1,33 +1,43 @@
-# Hi, I'm Sayantani Das 👋
+# Hi, I'm Sayantani 👋
 
-🎓 B.Tech CSE (AI & ML) Student at IEM, Kolkata
+🎓 B.Tech CSE (AI & ML) student at IEM, Kolkata
 
-💻 AI-Assisted Frontend Web Developer
+💻 Building practical software projects
+🤖 Exploring AI, Machine Learning & Computer Vision
+🔬 Interested in research, hackathons & student competitions
 
-🎨 Co-Founder of Design Craft Studio
+## 🛠️ Tech Stack
 
-🌱 Currently Learning
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-- Responsive Web Design
+C • C++ • Python
+HTML • CSS • JavaScript
+React • Next.js • Node.js • Tailwind CSS
+NumPy • Pandas
+MATLAB • Simulink
+Git • GitHub
 
-🚀 What I'm Building
-- Business Websites
-- Portfolio Websites
-- AI-Assisted Web Applications
-- Creative Digital Experiences
+## 🚀 Featured Projects
 
-📌 Featured Projects
-⭐ Assignment Planner
-⭐ IEM Smart Credit System
-⭐ Restaurant Website
-⭐ Salon Website
-⭐ Art Portfolio
+📸 Internet Photobooth
+🎓 IEM Smart Credit System
+📚 Assignment Planner
 
-📫 Connect with me
+## 🔬 Academic Work
 
-LinkedIn: www.linkedin.com/in/sayantani-das-6b4477379
-Portfolio:
-Email: sayantani.das030807@gmail.com
+🧠 NeuroDrive — AI-Powered Driver Alertness System
+♻️ RCubeBot — Smart Waste Segregation Concept
+
+## 🌱 Currently Learning
+
+• Artificial Intelligence & Machine Learning
+• Computer Vision
+• Problem Solving
+• Research & Technical Communication
+
+## 🎯 Looking For
+
+Hackathons • Research Opportunities • Student Conferences
+AI/ML Projects • International Opportunities
+
+## 🔗 Connect
+
+LinkedIn: linkedin.com/in/sayantani-das-6b4477379/
